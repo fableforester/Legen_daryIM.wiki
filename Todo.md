@@ -2,5 +2,5 @@
 * Actors erstellen
 * Websocket actors
 * Anbindung zu JPA
-* Lokale History in JacaScript
-* 
+* Lokale History in JavaScript
+* GUI entwerfen
